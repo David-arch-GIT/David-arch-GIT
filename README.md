@@ -28,8 +28,8 @@ Desarrollo apps Android con visión por computadora y aplicaciones web para prob
 <p>Aplicación web para organizar tareas con fechas, prioridades y categorías.</p>
 </td>
 <td width="50%" valign="top">
-<h3>🏺 Jatun Wasi</h3>
-<p>App para explorar objetos culturales en 3D mediante códigos QR.</p>
+<h3>🥽 Jatun Wasi</h3>
+<p>Experiencia de turismo cultural en realidad virtual sobre el patrimonio de Cochabamba, para Meta Quest 2 (proyecto de grado).</p>
 </td>
 </tr>
 <tr>
@@ -53,6 +53,7 @@ Desarrollo apps Android con visión por computadora y aplicaciones web para prob
 <table>
 <tr><td><b>Móvil</b></td><td><img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-10201d?style=for-the-badge&logo=kotlin&logoColor=e8a13a"> <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-10201d?style=for-the-badge&logo=jetpackcompose&logoColor=e8a13a"> <img alt="Flutter" src="https://img.shields.io/badge/Flutter-10201d?style=for-the-badge&logo=flutter&logoColor=e8a13a"></td></tr>
 <tr><td><b>Web</b></td><td><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-10201d?style=for-the-badge&logo=typescript&logoColor=e8a13a"> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-10201d?style=for-the-badge&logo=nextdotjs&logoColor=e8a13a"> <img alt="Python" src="https://img.shields.io/badge/Python-10201d?style=for-the-badge&logo=python&logoColor=e8a13a"> <img alt="Flask" src="https://img.shields.io/badge/Flask-10201d?style=for-the-badge&logo=flask&logoColor=e8a13a"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-10201d?style=for-the-badge&logo=fastapi&logoColor=e8a13a"></td></tr>
+<tr><td><b>3D y realidad virtual</b></td><td><img alt="Unreal Engine" src="https://img.shields.io/badge/Unreal%20Engine-10201d?style=for-the-badge&logo=unrealengine&logoColor=e8a13a"> <img alt="Blender" src="https://img.shields.io/badge/Blender-10201d?style=for-the-badge&logo=blender&logoColor=e8a13a"></td></tr>
 <tr><td><b>IA y datos</b></td><td><img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-10201d?style=for-the-badge&logo=scikitlearn&logoColor=e8a13a"> <img alt="pandas" src="https://img.shields.io/badge/pandas-10201d?style=for-the-badge&logo=pandas&logoColor=e8a13a"></td></tr>
 <tr><td><b>Bases de datos</b></td><td><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-10201d?style=for-the-badge&logo=postgresql&logoColor=e8a13a"> <img alt="Supabase" src="https://img.shields.io/badge/Supabase-10201d?style=for-the-badge&logo=supabase&logoColor=e8a13a"></td></tr>
 </table>
