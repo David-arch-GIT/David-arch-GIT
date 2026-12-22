@@ -7,6 +7,8 @@
 <p align="center">Estudiante de Ingeniería de Sistemas en UNIFRANZ · Cochabamba, Bolivia<br>
 Desarrollo apps Android con visión por computadora y aplicaciones web para problemas de mi entorno.</p>
 
+<p align="center"><img src="texto-animado.svg" alt="Creo apps Android con visión por computadora. Desarrollo aplicaciones web. Construyo mundos en realidad virtual. Estudio Ingeniería de Sistemas. Y me gustan los gatitos" width="100%"></p>
+
 ## 🚀 Proyectos
 
 <table>
@@ -59,7 +61,7 @@ Desarrollo apps Android con visión por computadora y aplicaciones web para prob
 <tr><td><b>Bases de datos</b></td><td><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-10201d?style=for-the-badge&logo=postgresql&logoColor=e8a13a"> <img alt="Supabase" src="https://img.shields.io/badge/Supabase-10201d?style=for-the-badge&logo=supabase&logoColor=e8a13a"></td></tr>
 </table>
 
-<p align="center">🐾 🐈 🐾 🐈 🐾</p>
+<p align="center"><img src="gatito.svg" alt="Un gatito con gorro navideño camina y deja huellas" width="100%"></p>
 
 <!-- Cuando tengas el enlace, quita estas marcas y complétalo:
 ## Contacto
