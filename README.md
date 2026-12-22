@@ -30,6 +30,7 @@ Desarrollo apps Android con visión por computadora y aplicaciones web para prob
 <td width="50%" valign="top">
 <h3>🥽 Jatun Wasi</h3>
 <p>Experiencia de turismo cultural en realidad virtual sobre el patrimonio de Cochabamba, para Meta Quest 2 (proyecto de grado).</p>
+<p>📱 También tiene una app para celular que muestra objetos culturales en 3D mediante códigos QR.</p>
 </td>
 </tr>
 <tr>
