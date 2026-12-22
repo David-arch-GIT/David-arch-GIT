@@ -61,7 +61,7 @@ Desarrollo apps Android con visión por computadora y aplicaciones web para prob
 <tr><td><b>Bases de datos</b></td><td><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-10201d?style=for-the-badge&logo=postgresql&logoColor=e8a13a"> <img alt="Supabase" src="https://img.shields.io/badge/Supabase-10201d?style=for-the-badge&logo=supabase&logoColor=e8a13a"></td></tr>
 </table>
 
-<p align="center"><img src="gatito.svg" alt="Un gatito con gorro navideño camina y deja huellas" width="100%"></p>
+<p align="center"><img src="gatito.svg" alt="Un gatito con cuernos de reno tira de un trineo con regalos y deja brillos y huellas" width="100%"></p>
 
 <!-- Cuando tengas el enlace, quita estas marcas y complétalo:
 ## Contacto
