@@ -7,6 +7,8 @@
 <p align="center">Estudiante de Ingeniería de Sistemas en UNIFRANZ · Cochabamba, Bolivia<br>
 Desarrollo apps Android con visión por computadora y aplicaciones web para problemas de mi entorno.</p>
 
+<p align="center"><a href="https://www.linkedin.com/in/david-fernandez-52809a458/"><img alt="Mi perfil de LinkedIn" src="https://img.shields.io/badge/LinkedIn-Con%C3%A9ctate%20conmigo-0a66c2?style=for-the-badge"></a></p>
+
 <p align="center"><img src="texto-animado.svg" alt="Creo apps Android con visión por computadora. Desarrollo aplicaciones web. Construyo mundos en realidad virtual. Estudio Ingeniería de Sistemas. Y me gustan los gatitos" width="100%"></p>
 
 ## 🚀 Proyectos
@@ -62,8 +64,3 @@ Desarrollo apps Android con visión por computadora y aplicaciones web para prob
 </table>
 
 <p align="center"><img src="gatito-reno.svg" alt="Un gatito con cuernos de reno tira de un trineo con regalos y deja brillos y huellas" width="100%"></p>
-
-<!-- Cuando tengas el enlace, quita estas marcas y complétalo:
-## Contacto
-[LinkedIn](https://www.linkedin.com/in/TU-USUARIO)
--->
